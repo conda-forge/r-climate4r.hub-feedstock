@@ -3,14 +3,14 @@
 
 package:
   name: r-climate4r.hub
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/SantanderMetGroup/climate4R.hub/archive/refs/tags/v{{ version }}.tar.gz
   sha256: a2b902f02c258980431944e2c16782e4c4a6e4c9dca992be83a54035ceb8ff48
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
